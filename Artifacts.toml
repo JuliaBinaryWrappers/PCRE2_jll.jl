@@ -1,170 +1,568 @@
 [[PCRE2]]
 arch = "aarch64"
-git-tree-sha1 = "ad578ecc1fed69ec5664cf33c64b72833abf4e73"
+git-tree-sha1 = "9ab8538d8af3d35bfb0fea73faa1a6f4e5ba6766"
 os = "macos"
+os_version = "20.0.0"
 
     [[PCRE2.download]]
-    sha256 = "b2e27149b2aa9eae2447673ff8e2733d62464430c7938dea8ca0ad5a5c6453cf"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "2c02fff7d8866c9d9a2b6d2ebe2d1031f897d0c2174b9c4522ea9a21396e90a0"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.aarch64-apple-darwin20.tar.gz"
 [[PCRE2]]
 arch = "aarch64"
-git-tree-sha1 = "1e2ad1bde4860b535b270c9ca459cda7401d4b9a"
+git-tree-sha1 = "1223d9864e6401c7426da335e7746ad7c734f0c3"
 libc = "glibc"
 os = "linux"
 
     [[PCRE2.download]]
-    sha256 = "c5adf73b7cab4530753fbc5f2aad0973e6965823f4ba5949445cdfdc69223f9f"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "3c760b6e6473a900ea8d6f05dcc0f2fd931ef23202965a1054fb693d1a64291b"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.aarch64-linux-gnu.tar.gz"
 [[PCRE2]]
 arch = "aarch64"
-git-tree-sha1 = "a28319ca56675e66ed29afecc94e85df79a2ac9e"
+git-tree-sha1 = "647cab4efe6cfcbe76ca5104735e33b2aef14724"
 libc = "musl"
 os = "linux"
 
     [[PCRE2.download]]
-    sha256 = "a979c69fbfac6e508aee33d4ddff06b1d8f86e02a1b815c70faebe85725ef400"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.aarch64-linux-musl.tar.gz"
+    sha256 = "008cb22551a09aa70d6ef54020d25ea13ea1165d7ee21440408dedc7cd7e176e"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.aarch64-linux-musl.tar.gz"
 [[PCRE2]]
 arch = "aarch64"
-git-tree-sha1 = "adee979da933fe157e1c1b3ba46df547f12ee01b"
+git-tree-sha1 = "856ab858ce38ce12dfa3e42ea8f281240a3467be"
 os = "freebsd"
+os_version = "14.1.0"
 
     [[PCRE2.download]]
-    sha256 = "7ee04a58527322d10f2520ceb9237f13131f27ec09e4e1515d304139ad36d8bf"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "bf6d00b7e8421084ff4156fcedd0797825cef8a1ec51685f7ce5e0b31ea05334"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.aarch64-unknown-freebsd14.1.tar.gz"
 [[PCRE2]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "a228c6cf5e6476903977a99b16e5564a9d20fe84"
+git-tree-sha1 = "d386ad3f4d68a922c2aedb7361d18616f87e58f2"
 libc = "glibc"
 os = "linux"
 
     [[PCRE2.download]]
-    sha256 = "fb467d33326fb2f79db3a6ab06f68b56d3e8dca6e9f52427b25b72339233dcf3"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "ccef5a54d42cf5ec28355961174fb2ad4647493701e91f25fbf5db0d0ebebaac"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.armv6l-linux-gnueabihf.tar.gz"
 [[PCRE2]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "789c21cee942457121327888078f33b210481778"
+git-tree-sha1 = "d42a0ea119d6a22612315a621e01466538d7b7b9"
 libc = "musl"
 os = "linux"
 
     [[PCRE2.download]]
-    sha256 = "9f075771108c03e7eabf5ae68cb2ffa9e3b9522657d3daa966710f23e0e669a3"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "838de7924f10e9f9dc4996a8aca7df8ece4bf6175a224af59dc98eeadabb6949"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.armv6l-linux-musleabihf.tar.gz"
 [[PCRE2]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "02ad592d6e05a3bdd871c6ad70cd70ec8fed970e"
+git-tree-sha1 = "a0b89e1bd7dab78a855aebb3200255f34d933f18"
 libc = "glibc"
 os = "linux"
 
     [[PCRE2.download]]
-    sha256 = "e92ca9ff783b7658238d3b0e15b905ccacf28c464a92d2c7cd33e5dc95f9cd62"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "6fc67513b11ef3a4521d83ede7fc283d2d20b67b621d234bead85bf9af6eaf61"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.armv7l-linux-gnueabihf.tar.gz"
 [[PCRE2]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "bcb0c232c2411ae8e57ce535f2ddd72959c762d4"
+git-tree-sha1 = "0b0978fe8023f98adbe82c71510d2a1d918c9059"
 libc = "musl"
 os = "linux"
 
     [[PCRE2.download]]
-    sha256 = "588ccd7a0bd48faeb0e326dcc06283c256fabc130a058ec2671b5b6e70114351"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "1c0cce0c9e2a66c6a7db592a490903c5c1d46a6ad6bd087a0429cc5a19e3a2cb"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.armv7l-linux-musleabihf.tar.gz"
 [[PCRE2]]
 arch = "i686"
-git-tree-sha1 = "a2b8068a65032bf95e9b73eb07a0908be07ba0c9"
+git-tree-sha1 = "279529691aeec03b6e0e5d03107a9283bb587e58"
 libc = "glibc"
 os = "linux"
 
     [[PCRE2.download]]
-    sha256 = "905c65a3eb8c7fa757a868b401a65cbb86e9c498c92f6802f238a010d8a87880"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.i686-linux-gnu.tar.gz"
+    sha256 = "6004c0b4a434268ab56cf71dd4dc26f1d36c184667878abc7736de7a9ac15b5e"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.i686-linux-gnu.tar.gz"
 [[PCRE2]]
 arch = "i686"
-git-tree-sha1 = "f346888ec08ddb6f0ce14144863015e381d9c3f4"
+git-tree-sha1 = "aee46c95e9fa82933244abd97eba1de13edcf0e4"
 libc = "musl"
 os = "linux"
 
     [[PCRE2.download]]
-    sha256 = "358043e6a4f4d6289a4b6daac4175d747cf791b637048374da7cf32db5f51c66"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.i686-linux-musl.tar.gz"
+    sha256 = "fe3b19b465b35d6a45da9514a995ca6d7125e4a1f640d95ff6f4e16efad7ea4e"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.i686-linux-musl.tar.gz"
 [[PCRE2]]
 arch = "i686"
-git-tree-sha1 = "325f4260aa8a7287a0ab3438e7d3c877cdf07452"
+git-tree-sha1 = "3a184e6209e6477ecc77e89364e94e9e95f134cc"
+libc = "msvcrt"
 os = "windows"
 
     [[PCRE2.download]]
-    sha256 = "b77101225a62060183ce64c6fbe1a711b887549572f79d7e3d396fef685282eb"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.i686-w64-mingw32.tar.gz"
+    sha256 = "9b79354e7f81f3dba5aca20943592e33abc15c1c51bded4a965c912a2b8325a8"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.i686-w64-mingw32.tar.gz"
 [[PCRE2]]
 arch = "powerpc64le"
-git-tree-sha1 = "cd371a60c780a0841bfda4307a1de900cab16327"
+git-tree-sha1 = "55e5e3bf12886c8caa287675ef9c97f991e233ca"
 libc = "glibc"
 os = "linux"
 
     [[PCRE2.download]]
-    sha256 = "41abec3bbae67c05b36f38cf3222500618c82669727c16186715edf28816bbb4"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "11d07e947b7a6b4a46eef1999d08e8281c3ea01180ef1b4676658cddeb70c383"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.powerpc64le-linux-gnu.tar.gz"
 [[PCRE2]]
 arch = "riscv64"
-git-tree-sha1 = "190421906ceccbbadc783a4b648676d9ffa2c93d"
+git-tree-sha1 = "c7b97bca749a080733f6848bb030f2c867a1893d"
 libc = "glibc"
 os = "linux"
 
     [[PCRE2.download]]
-    sha256 = "9f02ac8223e21e6eaaf979c5d22ae6e3709ec6451b1764d80f176c76d50f45d4"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.riscv64-linux-gnu.tar.gz"
+    sha256 = "d1a1dc33eadec0fdbc7a462af382742dbf72a86760731b4a620418705415aab5"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.riscv64-linux-gnu.tar.gz"
 [[PCRE2]]
 arch = "x86_64"
-git-tree-sha1 = "547f29391f235ddf79832232b84fc4f6043e0305"
+git-tree-sha1 = "e89a4568fa545a4763d177f41639cb2cdda302d4"
 os = "macos"
+os_version = "14.0.0"
 
     [[PCRE2.download]]
-    sha256 = "43bf2e71f5b79e33b11534c20315da54c3f1296f73d11b4b693c622705710317"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.x86_64-apple-darwin.tar.gz"
+    sha256 = "b4f5a25123b114c4ec5241b6daf88b46b33f024375833d408580ce1573787e97"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.x86_64-apple-darwin14.tar.gz"
 [[PCRE2]]
 arch = "x86_64"
-git-tree-sha1 = "4ebde15137d6aa3c6b6ed61bbddc1e60fbb6068c"
+git-tree-sha1 = "8638a98f12425e1ca447a2ac43a1da54757ba2e6"
 libc = "glibc"
 os = "linux"
 
     [[PCRE2.download]]
-    sha256 = "81a9d677e1a6e4ecb7f876d7fe941a5fc8d233c6c519bbdf8c1710da9929ae9b"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "5de0061f39f3ed87b97c2889a70255803838c2bde834a1d511771ab19f6021d1"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.x86_64-linux-gnu.tar.gz"
 [[PCRE2]]
 arch = "x86_64"
-git-tree-sha1 = "656d0fd877ab1a3f7e4bbc12052075376ac5097b"
+git-tree-sha1 = "ebb8539851ddb7e445b919251d0968d61a6fd643"
 libc = "glibc"
 os = "linux"
 sanitize = "memory"
 
     [[PCRE2.download]]
-    sha256 = "5a8cc5d7bad5be8374f15c417744c471d90b10a7c7ab18dbace546d2fad3beb8"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.x86_64-linux-gnu-sanitize+memory.tar.gz"
+    sha256 = "4e829c834373b1fb09eef5244861a5ce828702931dc138037eed071d98d33dc7"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
 [[PCRE2]]
 arch = "x86_64"
-git-tree-sha1 = "20826e85d8e252970eb5c0f801cb8b8d7ba67756"
+git-tree-sha1 = "392bbe33e89726d775c0604368df94f1bd8465db"
 libc = "musl"
 os = "linux"
 
     [[PCRE2.download]]
-    sha256 = "76a00c0a6397ff009c8029ffe8af33a5b29295bf2abc2196af90b6745cccb844"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.x86_64-linux-musl.tar.gz"
+    sha256 = "fbbf601dfaa90fd322f92ced0e7bcf87dcefda95f904a714ad1af0069f0bc6b5"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.x86_64-linux-musl.tar.gz"
 [[PCRE2]]
 arch = "x86_64"
-git-tree-sha1 = "912aabf282fe5b5251314b7e334e5c2dbdefc032"
+git-tree-sha1 = "f3226a7be230e175affc12cebcb6176c84316525"
 os = "freebsd"
+os_version = "14.1.0"
 
     [[PCRE2.download]]
-    sha256 = "f00b732d187779ec6d1ed455330357e66e89a16094caa7b22eefbcfe78f50f0e"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "3602bbb7955fe7329f3b93e159b6eec2b879a6d3f080a21c52b97173557bf832"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.x86_64-unknown-freebsd14.1.tar.gz"
 [[PCRE2]]
 arch = "x86_64"
-git-tree-sha1 = "85c08fef439fdf68edca44239928bac6d4b769c0"
+git-tree-sha1 = "fbe952090ecc3ef923c30d6f0e9a481caa650607"
+libc = "msvcrt"
 os = "windows"
 
     [[PCRE2.download]]
-    sha256 = "767db29a16ec16f88a774208ef27865723734c2ca476793abde0e356ab065cc5"
-    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.49.1+0/PCRE2.v10.49.1.x86_64-w64-mingw32.tar.gz"
+    sha256 = "0a6828c0d1ac4047dc3f63d720a67f9c1df75771c3d835a3f6a17eb153ef9ab5"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2.v10.50.0.x86_64-w64-mingw32.tar.gz"
+
+[[PCRE2-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "00f7f31276f159ece0322f14151ada819fecb86f"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "dd715455b57192fbfc425db951f2b6718f72805319805854753f82ae6d2241a0"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.aarch64-apple-darwin20.tar.gz"
+[[PCRE2-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "fb872e1093c88b7fb2f5ed0b2368211a75225dc9"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "c91b4b64775aae3d0678733b42bca90e624c49f3e174c303450d406f480acf40"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.aarch64-linux-gnu.tar.gz"
+[[PCRE2-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "f4080e6ca23c5feeed92e64bee9dd4dae10ed5d6"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "69450d8958efc081d18717e66b77288e0f6cf1997a953df7233bd7f458b69d83"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.aarch64-linux-musl.tar.gz"
+[[PCRE2-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "1a03cb91abcbc19ec4b6c1d79f131343109b94f5"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "4d99d6fb86e2995deda9746ac16a588d238f1ad8565edd4cf8e6792b8c5ee90f"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.aarch64-unknown-freebsd14.1.tar.gz"
+[[PCRE2-build_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "ac03889b12a0b111472ddbf37385b6104cfa2a95"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "6e7ab01b7048167eb84f9e61eede2bc780fea290682ca11a6cf2c7f453e14b87"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.armv6l-linux-gnueabihf.tar.gz"
+[[PCRE2-build_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "8b08d209f45d3cc03f0aa3e03a1f8fe2259c8e31"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "6e8a9eff8880d536540e2b6eb5458698a3da81a295c7e48ca667fca65eab58ba"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.armv6l-linux-musleabihf.tar.gz"
+[[PCRE2-build_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "6a406a586d895a443375a61fa59ea2072a11b43a"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "f258e8ddafd1161abae6bf18a48f5d5a4ed7197163f55fa71af93866a14a4d7f"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.armv7l-linux-gnueabihf.tar.gz"
+[[PCRE2-build_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "dd9bb9a0d3595d6354f8c5242c3aa815236f60b5"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "7f6a9681e5507384ec4bccd8d9f60f4343335aee3c6d33ad85048b9f6de91a73"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.armv7l-linux-musleabihf.tar.gz"
+[[PCRE2-build_log]]
+arch = "i686"
+git-tree-sha1 = "155a8c659267b79c523b670d7ca5d72692035825"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "f560dea37cdc0a560d64fa766d62b108cb591cd2d3c639430909a1c868c9271e"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.i686-linux-gnu.tar.gz"
+[[PCRE2-build_log]]
+arch = "i686"
+git-tree-sha1 = "274adbc34116a98699ed5ad9515a947922dd2a52"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "3ffa1e935ca4b483f9d1a97da84ce04448ec13a02e8564d9c661d0b92e5a9694"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.i686-linux-musl.tar.gz"
+[[PCRE2-build_log]]
+arch = "i686"
+git-tree-sha1 = "c065e9c2c18f8d0b0b9d6fd488a959c56841fb04"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "152d2becd175afbe5f49c91137001c147bd8c04d1b968718acbebbbf9f516be2"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.i686-w64-mingw32.tar.gz"
+[[PCRE2-build_log]]
+arch = "powerpc64le"
+git-tree-sha1 = "263cce3352131cfecb7cd9da47b188cb3ccd0d66"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "96fa81bc9a728a9619bd5372ab3df4bd103d6710a8f77b5aba134d6dcdb0ac32"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.powerpc64le-linux-gnu.tar.gz"
+[[PCRE2-build_log]]
+arch = "riscv64"
+git-tree-sha1 = "44dc1ae09e451d9cfbdd7ada84b8b0d377ec854d"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "568b4328d5a404376024b7f4c49568cb11082406f213aa29d541c1b09b3a1ea7"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.riscv64-linux-gnu.tar.gz"
+[[PCRE2-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "1ab6f4e8c453e257fd951d1ef623b5ebc8391aa2"
+lazy = true
+os = "macos"
+os_version = "14.0.0"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "b586fb2c1c6ce756387add7fae01b7e85564a6c6a976b2a6f600fd906f385928"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.x86_64-apple-darwin14.tar.gz"
+[[PCRE2-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "12d30fab259b04378933bef0433a28a67b539482"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "a86b4b01f9299b4aa9eaae54c61a4a831e503e3ff333ec8479c4255978201618"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.x86_64-linux-gnu.tar.gz"
+[[PCRE2-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "e30c267272e570fe06fa3dd979356a1f1c595520"
+lazy = true
+libc = "glibc"
+os = "linux"
+sanitize = "memory"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "1a63148dce916be8d73fa0e2b78fc3fa48260d086f5e7e385ae7724af6b55cfb"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+[[PCRE2-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "2d87250df2ada8b3672a3ed2de720550b44fe821"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "10f77e83f276c3dbaf490fc654d39932b2545f61d547cc641c71dd9ce8e8133e"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.x86_64-linux-musl.tar.gz"
+[[PCRE2-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "736a0888ce42fd2c32ddb10cbccf4419f2304746"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "6c80c6dea09ae2f3a26244aca3ee00a10ff660b3ece619fba0e3c2ed1e2b419d"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.x86_64-unknown-freebsd14.1.tar.gz"
+[[PCRE2-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "f5566055a345feb4ac30dc168c07fe0fa3164e42"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[PCRE2-build_log.download]]
+    sha256 = "c99d8b249f79ab1c41f9a1d73acd146ecdaa43c80d94fe0f4860bfab931fab94"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-build_log.v10.50.0.x86_64-w64-mingw32.tar.gz"
+
+[[PCRE2-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "e0534ab50f7b1bcebaf9ed2b1aef0982da96d4f5"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "f144a4ab745d1a68c8d5b2c2e7e8d7c85844d0e4ada72afc4b32f1500a507c46"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.aarch64-apple-darwin20.tar.gz"
+[[PCRE2-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "7bfbb01e33998074e7b82f20060968957229da21"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "927cfa9b2360daac2325b6045cd6e1cb5f604c9ed3b3de1e7bf12542725cd37d"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.aarch64-linux-gnu.tar.gz"
+[[PCRE2-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "143cb079e3fd40e0581edebe725edc2ece035e23"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "cffc9591c013156671b5109b754c263ef5dc93664a398835c7979d9bb61dca31"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.aarch64-linux-musl.tar.gz"
+[[PCRE2-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "04a010694179d25a605959627b865d1597520287"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "cb0311e1211a19be399f744dc2e3cd0887b9f27175ce3b12dbcba952279a9946"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.aarch64-unknown-freebsd14.1.tar.gz"
+[[PCRE2-extract_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "e40a1f0dc331ca05a94898f4caf34ee8cfe1d91d"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "e44373314144345b9631351732b57792f80bf4e392ebfdcd178c780bbb9209ba"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.armv6l-linux-gnueabihf.tar.gz"
+[[PCRE2-extract_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "942877a83b58bba3dd5081b964759827f69a2362"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "f5b0f2c2ade439047ce1b71f4720ac964750eb07b6d5d53860a5e2d100ec815e"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.armv6l-linux-musleabihf.tar.gz"
+[[PCRE2-extract_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "f4933b533c648c70bde67bd4a17c27151d32a3d9"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "c4d25507dbadabe0ad6f296ee85d3e9c27e19a5f6e080ff14b1b81d12cdf6dde"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.armv7l-linux-gnueabihf.tar.gz"
+[[PCRE2-extract_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "03e98e539ce1d5fcaaa2140a975e155b81daf15a"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "09d4a177303e17b5cd3185adb333b5612eafc1179f3ef34ed197fa156ac5a610"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.armv7l-linux-musleabihf.tar.gz"
+[[PCRE2-extract_log]]
+arch = "i686"
+git-tree-sha1 = "898093a1652d2016483f11cf48bcb42900e91983"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "186c6078016c61576d97ece06418cfe1260f69d033fd182221edfa318924f269"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.i686-linux-gnu.tar.gz"
+[[PCRE2-extract_log]]
+arch = "i686"
+git-tree-sha1 = "d7b19031c8da3c009b87b6e8cd6297c6742872db"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "5917de6dbad30b23b329759e0dbc14dd182dacbefe40de418e21db255f21e984"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.i686-linux-musl.tar.gz"
+[[PCRE2-extract_log]]
+arch = "i686"
+git-tree-sha1 = "2448a3ebcded1b1df8a5ab0f41884632b5057dfd"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "840bc4e4a9ac7ceca7f8d3114d16348eeab7f2acf2093351342664b9dff9288c"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.i686-w64-mingw32.tar.gz"
+[[PCRE2-extract_log]]
+arch = "powerpc64le"
+git-tree-sha1 = "d209734dfdad5fd13b047dee4ee95867f4ae970c"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "8d6f12e86cf409a037ee60241c3229e403899a2458b5273fafe7aad7abff0f4d"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.powerpc64le-linux-gnu.tar.gz"
+[[PCRE2-extract_log]]
+arch = "riscv64"
+git-tree-sha1 = "5d21c4d713562c38a45e5ca9f4be1957874333af"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "81e7d6d609cf6c29b1eefa35e17c9d54588476d444ff7368ec4f7abcd53a7c12"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.riscv64-linux-gnu.tar.gz"
+[[PCRE2-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "8efb379f80cfdc0375d2f063d06746ea5fe119e7"
+lazy = true
+os = "macos"
+os_version = "14.0.0"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "38886449e37c6adb6d4256d527c9a2b3e4c98882f29bc6324a6e6cc568750672"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.x86_64-apple-darwin14.tar.gz"
+[[PCRE2-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "6acc4db05ff6e9e9844a8e823a2e839f58bd8a03"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "9617648523e8a55de5f690e6fa1a9f806a4227a116339572ec203f247a4553b0"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.x86_64-linux-gnu.tar.gz"
+[[PCRE2-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "7dd33402f268a7dbe514c15a1d230cb901abb3ea"
+lazy = true
+libc = "glibc"
+os = "linux"
+sanitize = "memory"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "9c15274a91584394e0eba2e8b3b4a9df30597aa08c3a19620c31538873c547c9"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+[[PCRE2-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "88f0fd8c1e4ff56209138e5f267018dcfc03d51f"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "6af348f1daeaf701058b58392f1198840d32671997f313b6787e77072c46157b"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.x86_64-linux-musl.tar.gz"
+[[PCRE2-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "80a08151b6b3273612bfd8ca508a5a1f671fde21"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "9b151671599a4bcdd26e4b98ba555125466442130009dd71cc82f147e0072ae8"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.x86_64-unknown-freebsd14.1.tar.gz"
+[[PCRE2-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "e9ae0ffa754cbba54f4e9c9d0a218bbc30ac9f31"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[PCRE2-extract_log.download]]
+    sha256 = "2c90a625a07985fd67935c739bc39a9088853c4b64867628a655edd081dd3bcb"
+    url = "https://github.com/JuliaBinaryWrappers/PCRE2_jll.jl/releases/download/PCRE2-v10.50.0/PCRE2-extract_log.v10.50.0.x86_64-w64-mingw32.tar.gz"
